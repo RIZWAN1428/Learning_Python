@@ -13,9 +13,10 @@ for i in s1:
     print(i, end=" ")
 # check if item exist in set
 print("G" in s1)
-
-#Values in a dictionary can be of any datatype and can be duplicated,
-#whereas keys can’t be repeated and must be immutable.
+'''
+Values in a dictionary can be of any datatype and can be duplicated,
+whereas keys can’t be repeated and must be immutable.
+'''
 
 d = {1: 'Green', 'color': 'white', 3: 'Brown'}
 print(d)
